@@ -161,4 +161,4 @@ Também não mexe em HUD, marcadores, colisões ou empregos.
 3. Atualize `Config.Product.Version` e rode `restart groupbritto_fpsboost`.
 
 ---
-**GROUP BRITTO** · Suporte: ver aba Sobre.
+**GROUP BRITTO** · Suporte: [Discord](https://discord.gg/Uyg7GrT8Tu)
